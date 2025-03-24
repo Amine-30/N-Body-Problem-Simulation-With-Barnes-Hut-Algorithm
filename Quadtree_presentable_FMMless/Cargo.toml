@@ -1,0 +1,9 @@
+[package]
+name = "FMM11"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.24"
+rand = "0.8"
+nalgebra = "0.32"
